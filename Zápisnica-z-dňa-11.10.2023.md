@@ -11,6 +11,7 @@ Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
 - @Tomas písal funkcie projektu
 - @Lucia opravovala poznámky pre zadávateľa a písala úvodné kapitoly pre katalóg požiadaviek
 - @Robert a @Matúš písali špecifické požiadavky
+- práca na doma: dokončenie katalógu
 
 **Budúca agenda:**
 - prediskutovanie rôznych technológii a postupov pri vývoji systému
