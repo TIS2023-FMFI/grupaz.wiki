@@ -1,6 +1,4 @@
-Dátum: 11.10.2023 o 8:00
-
-Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
+Dátum: 11.10.2023 o 8:00</br>Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
 
 **Plánovaná agenda:**
 - oprava poznámok zo stretnutia
