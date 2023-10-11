@@ -1,0 +1,17 @@
+Dátum: 11.10.2023 o 8:00
+Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
+
+**Plánovaná agenda:**
+- oprava poznámok zo stretnutia
+- tvorba katalógu požiadaviek
+
+**Priebeh stretnutia:**
+- opravili sme poznámky podľa pokynov zadávateľa
+- písali sme katalóg požiadaviek, pri ktorom vzrástli otázky, a tak sme sa dohodli na ďalšom stretnutí so zadávateľom
+- @Tomas písal funkcie projektu
+- @Lucia opravovala poznámky pre zadávateľa a písala úvodné kapitoly pre katalóg požiadaviek
+- @Robert a @Matúš písali špecifické požiadavky
+
+**Budúca agenda:**
+- prediskutovanie rôznych technológii a postupov pri vývoji systému
+- začatie tvorby návrhu  
