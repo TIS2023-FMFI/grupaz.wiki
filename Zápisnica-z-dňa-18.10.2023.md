@@ -2,8 +2,8 @@ Dátum: 11.10.2023 o 8:00 <br/>
 Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
 
 **Plánovaná agenda:**
-- oprava poznámok zo stretnutia
-- tvorba katalógu požiadaviek
+- oprava katalógu požiadaviek po stretnutí s profesorom
+- rozdelenie technológii
 
 **Priebeh stretnutia:**
 - opravili sme poznámky podľa pokynov zadávateľa
