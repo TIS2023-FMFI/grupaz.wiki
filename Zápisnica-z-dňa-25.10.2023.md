@@ -13,7 +13,7 @@ Zhodnotili sme prácu, ktorú sme si minule rozdelili. Každý urobil to čo mal
 - @Lahučká dorobí UML sequence diagram, komunikácia so zadávateľom (odovzdanie KP, kontrola používateľského rozhrania, odpovede na otázky)
 - @Pagáč dorobí UML class diagram
 - @Ratkovský pozrie sa na komunikáciu medzi PHP a excelom
-- @Vikiszály dorobí sequence diagram, výber DS
+- @Vikiszály dorobí sequence diagram, výber DS, pridá GUI do návrhu
 <br/> [[katalóg|https://docs.google.com/document/d/12GeObLaJbIXxlDPSqzpJopykGjlyesgA/edit?usp=drive_link&ouid=106808401360159330141&rtpof=true&sd=true]] 
 <br/> [[návrh|https://docs.google.com/document/d/193pqSDezbZ9DZw59x0aLAZhEzIZQ6uDF1kVEl4i_CSw/edit?usp=sharing]]
 
