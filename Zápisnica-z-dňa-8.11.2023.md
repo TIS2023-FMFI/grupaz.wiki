@@ -7,9 +7,7 @@ Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
 - dohodnutie sa na testovacom projekte v symfony
 
 **Priebeh stretnutia**<br/>
-Zhodnotili sme prácu, ktorú sme si minule rozdelili. Každý urobil to čo mal a čo mu bolo povedané na čas. Potom sme si spolu prešli pripomienky, ktoré sme dostali ku katalógu požiadaviek a k návrgu. Inštalovali sme a nastavovali si pracovné prostredie symfony, dohodli sme sa na pilotnom projekte v symfony aby sme sa s ním naučili pracovať a rozdelili prácu na najbližší týždeň do ďalšieho stretnutia.
-
---Počas stretnutie sme inštalovali potrebné súbory na rozbehnutie symfony (PHP, PHPstorm, composer, symfony). Následne sme spustili databázu MySQL, si vyklonovali si repozitár a spravili pull z branchu Lucia, kde bola nahratá skúšobná verzia slúžiaca na pochopenie fungovania symfony. Všetkým sa na konci stretnutia poradilo spustiť program a otvoriť web stránku na lokálnej IP adrese.--
+Zhodnotili sme prácu, ktorú sme si minule rozdelili. Každý urobil to čo mal a čo mu bolo povedané na čas. Potom sme si spolu prešli pripomienky, ktoré sme dostali ku katalógu požiadaviek a k návrhu. Inštalovali sme a nastavovali si pracovné prostredie symfony (PHP, PHPstorm, composer, symfony). Následne sme spustili databázu MySQL, vyklonovali si repozitár a spravili pull z branchu Lucia, kde bola nahratá skúšobná verzia slúžiaca na pochopenie fungovania symfony. Všetkým sa na konci stretnutia poradilo spustiť program a otvoriť web stránku na lokálnej IP adrese. Nedohodli sme sa na pilotnom projekte, ale budeme rovno tvoriť kód pre našu stránku, aby sme sa naučili pracovať s touto technológiou a rozdelili sme si prácu na najbližší týždeň do ďalšieho stretnutia.
 
 <br/> Práca do budúceho stretnutia:
 - @vsetci práca na návrhu a učenie sa v symfony
