@@ -11,7 +11,7 @@ Zhodnotili sme prácu, ktorú sme si minule rozdelili. Každý urobil to čo mal
 
 <br/> Práca do budúceho stretnutia:
 - @vsetci práca na návrhu a učenie sa v symfony
-- @Lahučká dorobí UML implemantation diagram, práca na GUI v symfony, komunikácia so zadavateľom (KP, Návrh, DS zabezpečovateľ)
+- @Lahučká práca na GUI v symfony, komunikácia so zadavateľom (KP, Návrh, DS zabezpečovateľ)
 - @Pagáč dorobí UML class diagram
 - @Ratkovský ???
 - @Vikiszály tvorba GUI v symfony, úprava návrhu
