@@ -2,14 +2,14 @@ Dátum: 15.11.2023 o 8:10 <br/>
 Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
 
 **Plánovaná agenda:**
-- dsds
--dsd
+- práca na evolučnom projekte
+- tvorba testovacích scenárov
 
 **Priebeh stretnutia**<br/>
+Zhodnotili sme prácu, ktorú sme si minule rozdelili. Každý urobil to čo mal a čo mu bolo povedané na čas. Prediskutovali sme formu a obsah testovacích scenárov. Rozdelili sme si prácu a každý a rozdelili sme si prácu na najbližší týždeň do ďalšieho stretnutia.
 
 
 <br/> Práca do budúceho stretnutia:
-- @vsetci ???
 - @Lahučká ???
 - @Pagáč ???
 - @Ratkovský ???
@@ -18,4 +18,4 @@ Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
 <br/> [[návrh|https://docs.google.com/document/d/193pqSDezbZ9DZw59x0aLAZhEzIZQ6uDF1kVEl4i_CSw/edit?usp=sharing]]
 
 **Budúca agenda:**
-- ukončiť návrh, odsúhlasiť návrh, rozdeliť si ďalšiu prácu
+- ukončiť návrh, dokončiť testovacie scenáre, rozdeliť si ďalšiu prácu
