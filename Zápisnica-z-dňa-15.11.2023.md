@@ -12,7 +12,7 @@ Zhodnotili sme prácu, ktorú sme si minule rozdelili. Každý urobil to čo mal
 <br/> Práca do budúceho stretnutia:
 - @Lahučká upraví sekvenčný diagram a začne pracovať na stránke pre zabudnuté heslo a reset hesla (posielanie emailov)
 - @Pagáč pripraví testovacie scenáre
-- @Ratkovský ???
+- @Ratkovský upravenie výpisu grupáží pre admina
 - @Vikiszály písanie stránky na zobrazovanie priebehu skenovania VISiek vozidiel
 <br/> [[katalóg|https://docs.google.com/document/d/12GeObLaJbIXxlDPSqzpJopykGjlyesgA/edit?usp=drive_link&ouid=106808401360159330141&rtpof=true&sd=true]] 
 <br/> [[návrh|https://docs.google.com/document/d/193pqSDezbZ9DZw59x0aLAZhEzIZQ6uDF1kVEl4i_CSw/edit?usp=sharing]]
