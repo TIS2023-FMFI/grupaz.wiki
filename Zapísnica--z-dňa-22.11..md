@@ -1,4 +1,4 @@
-Dátum: 15.11.2023 o 8:10 <br/>
+Dátum: 22.11.2023 o 8:10 <br/>
 Zoznam prítomných: Lahučká, Vikiszály, Ratkovský, Pagáč
 
 **Plánovaná agenda:**
