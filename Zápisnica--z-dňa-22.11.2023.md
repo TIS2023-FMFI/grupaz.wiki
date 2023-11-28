@@ -11,7 +11,7 @@ Zhodnotili sme prácu, ktorú sme si minule rozdelili. Každý urobil to čo mal
 
 <br/> Práca do budúceho stretnutia:
 - @Lahučká upload a export dat do a z databazy
-- @Pagáč uprava implementacie
+- @Pagáč uprava implementacie, dokončenie testovacích scenárov
 - @Ratkovský 
 - @Vikiszály písanie stránky na zobrazovanie priebehu skenovania VISiek vozidiel, timeout skenovania
 <br/> [[katalóg|https://docs.google.com/document/d/12GeObLaJbIXxlDPSqzpJopykGjlyesgA/edit?usp=drive_link&ouid=106808401360159330141&rtpof=true&sd=true]] 
