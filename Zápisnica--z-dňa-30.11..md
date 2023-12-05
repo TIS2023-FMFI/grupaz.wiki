@@ -10,7 +10,7 @@ Zhodnotili sme prácu, ktorú sme si minule rozdelili. Každý urobil to čo mal
 
 <br/> Práca do budúceho stretnutia:
 - @Lahučká import dat do databazy, nachystanie crona na spracovanie importnovanych dat
-- @Pagáč logovanie do súboru
+- @Pagáč logovanie do databázy
 - @Ratkovský dashboard pre admina
 - @Vikiszály timeout skenovania, kontrola statusu grupaze, tvorba prekladov
 <br/> [[katalóg|https://docs.google.com/document/d/12GeObLaJbIXxlDPSqzpJopykGjlyesgA/edit?usp=drive_link&ouid=106808401360159330141&rtpof=true&sd=true]] 
